@@ -32,8 +32,8 @@
     "db:studio": "prisma studio"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.2",
-    "@as-integrations/express5": "^1.1.2",
+    "@apollo/server": "^6.0.0",
+    "@as-integrations/express5": "^2.0.0",
     "@nestjs/apollo": "^14.2.0",
     "@nestjs/common": "^12.5.0",
     "@nestjs/config": "^12.1.1",
